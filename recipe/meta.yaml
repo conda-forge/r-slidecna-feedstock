@@ -3,7 +3,7 @@
 
 package:
   name: r-slidecna
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4d46ac297f2fd5fadb258221ee592653ba175f66f7244d1e809c922794e35cc0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
